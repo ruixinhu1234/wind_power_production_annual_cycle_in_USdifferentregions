@@ -31,3 +31,10 @@ The project is organized around four questions:
 - 04_correlation: Examine regional correlations, seasonal anomalies, and geographical distances.
 - 05_pooling: Evaluate the smoothing benefits of combining wind resources across states and regions.
 - 06_limitation: Conduct sensitivity analyses for new plants, interannual variability, and capacity shares.
+
+## Key Findings
+- Wind power production exhibits distinct seasonal patterns across the eight U.S. regions.
+- Regional correlations generally decrease with geographical distance, even after removing the seasonal cycle.
+- Combining wind resources from Wyoming and California reduces the CV of monthly capacity factors by 43.7% relative to Wyoming and 49.7% relative to California.
+- Geographic aggregation reduces average variability, although the additional smoothing benefits diminish as more regions are included.
+- Sensitivity analyses indicate that the smoothing effect remains robust under different data-screening conditions and interannual variations.
