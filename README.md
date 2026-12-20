@@ -26,9 +26,9 @@ The project is organized around four questions:
 
 ## Analysis Workflow
 Code Section	    Description
-01_load_eia923	  Load and process monthly wind electricity generation data.
-02_merge_eia860	  Merge generation, installed capacity, and plant location data to calculate capacity factors.
-03_annual_cycle	  Analyze regional seasonal patterns and monthly capacity factor climatologies.
-04_correlation	  Examine regional correlations, seasonal anomalies, and geographical distances.
-05_pooling	      Evaluate the smoothing benefits of combining wind resources across states and regions.
-06_limitation	    Conduct sensitivity analyses for new plants, interannual variability, and capacity shares.
+- 01_load_eia923	  Load and process monthly wind electricity generation data.
+- 02_merge_eia860	  Merge generation, installed capacity, and plant location data to calculate capacity factors.
+- 03_annual_cycle	  Analyze regional seasonal patterns and monthly capacity factor climatologies.
+- 04_correlation	  Examine regional correlations, seasonal anomalies, and geographical distances.
+- 05_pooling	      Evaluate the smoothing benefits of combining wind resources across states and regions.
+- 06_limitation	    Conduct sensitivity analyses for new plants, interannual variability, and capacity shares.
