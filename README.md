@@ -17,4 +17,4 @@ The project is organized around four questions:
   Wind plants are selected using fuel code `WND` and prime mover `WT`.
 - **EIA-860** (plant location and nameplate capacity): https://www.eia.gov/electricity/data/eia860/
 
-  Raw files are not stored in this repository because of size; download them from the links above and place them in the `data/` folder.
+  The data used in this study cover the period from January 2021 to December 2025. The EIA-923 and EIA-860 source files are organized by year in the data/ directory. The original datasets can also be obtained from the official EIA websites provided above.
