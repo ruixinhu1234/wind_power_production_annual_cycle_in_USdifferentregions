@@ -18,3 +18,8 @@ The project is organized around four questions:
 - **EIA-860** (plant location and nameplate capacity): https://www.eia.gov/electricity/data/eia860/
 
   The data used in this study cover the period from January 2021 to December 2025. The EIA-923 and EIA-860 source files are organized by year in the data/ directory. The original datasets can also be obtained from the official EIA websites provided above.
+
+- Temporal resolution: Monthly
+- Study period: 2021–2025
+- Spatial coverage: Eight U.S. regions
+- Data processing: Capacity-weighted aggregation and screening of newly commissioned plants
